@@ -1,0 +1,18 @@
+@page
+@{
+      double lado1 = 7;
+      double lado2 = 7;
+      double lado3 = 7;
+      double baseTriangulo = 7;
+      double alturaTriangulo = 6.06;
+
+      double Perimetro = Application.Figura261E01.Perimetro(lado1, lado2, lado3);
+      double Area = Application.Figura261E01.Area(baseTriangulo, alturaTriangulo);
+      double Volumen = Application.Figura261E01.Volumen(Area, alturaTriangulo);
+}
+El perimetro de la base de un prisma triangular de lados @lado1 cm, @lado2 cm, @lado3 cm, es @Perimetro  cm
+<br />
+El área de la base de un Prisma triangularr de @baseTriangulo cm y @alturaTriangulo cm es @Area cm2
+<br />
+El volumen un Prisma Triangular con un área de la base de @Area cm2
+y @alturaTriangulo cm de altura es @Volumen cm3

@@ -1,0 +1,11 @@
+C:\Users\hilda\Project\src\Application\bin\Debug\net9.0\Application.deps.json
+C:\Users\hilda\project\src\Application\bin\Debug\net9.0\Application.dll
+C:\Users\hilda\project\src\Application\bin\Debug\net9.0\Application.pdb
+C:\Users\hilda\project\src\Application\obj\Debug\net9.0\Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hilda\project\src\Application\obj\Debug\net9.0\Application.AssemblyInfoInputs.cache
+C:\Users\hilda\project\src\Application\obj\Debug\net9.0\Application.AssemblyInfo.cs
+C:\Users\hilda\project\src\Application\obj\Debug\net9.0\Application.csproj.CoreCompileInputs.cache
+C:\Users\hilda\project\src\Application\obj\Debug\net9.0\Application.dll
+C:\Users\hilda\project\src\Application\obj\Debug\net9.0\refint\Application.dll
+C:\Users\hilda\project\src\Application\obj\Debug\net9.0\Application.pdb
+C:\Users\hilda\Project\src\Application\obj\Debug\net9.0\ref\Application.dll
